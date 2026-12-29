@@ -1,6 +1,6 @@
 /* Keeps a copy of the app on the phone so it opens without internet.
    Change VERSION whenever any app file changes, so phones pick up the update. */
-const VERSION = 'planner-v2';
+const VERSION = 'planner-v3';
 const FILES = ['./', 'index.html', 'app.js', 'foods.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 const FONT = 'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap';
 

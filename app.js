@@ -218,7 +218,7 @@ async function restore(file){
 
 /* Safari and the Home Screen app keep separate data on iPhone, so say so before anything is typed */
 const inSafari=()=>/iPhone|iPad/.test(navigator.userAgent)&&!navigator.standalone;
-const installCard=()=>inSafari()?`<div style="height:10px"></div><div class="card c-lilac"><h2>${L('Install me first','Instálame primero')}</h2>${L('Tap Share, then "Add to Home Screen". Then always open the planner from its flower icon: what you type here in Safari does not move there.','Toca Compartir y luego "Agregar a inicio". Después abre siempre el planner desde el ícono de la flor: lo que escribas aquí en Safari no se pasa allá.')}</div>`:'';
+const installCard=()=>inSafari()?`<div style="height:10px"></div><div class="card c-lilac"><h2>${L('Install me first','Instálame primero')}</h2>${L('Tap Share, then "Add to Home Screen". Then always open the planner from its Home Screen icon: what you type here in Safari does not move there.','Toca Compartir y luego "Agregar a inicio". Después abre siempre el planner desde su ícono en la pantalla de inicio: lo que escribas aquí en Safari no se pasa allá.')}</div>`:'';
 
 function render(){stale=false;
   document.documentElement.lang=lang();const name=S().name;
